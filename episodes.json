@@ -297,7 +297,7 @@
    "title": "Why It Sucked to Be a Medieval Assassin",
    "subtitle": "",
    "when": "c. AD 1100 - 1500",
-   "length": "about 2 hr 31 min",
+   "length": "2 hr 32 min",
    "sound": "rain",
    "tags": [
     "sucked",
@@ -306,7 +306,7 @@
    ],
    "section": "medieval",
    "series": null,
-   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "url": "https://www.youtube.com/watch?v=nVlSOF0B9OA",
    "era": "medieval",
    "wave": 9
   },
@@ -375,7 +375,7 @@
    ],
    "section": "war",
    "series": "Julius Caesar",
-   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "url": "https://www.youtube.com/watch?v=qwodGU-kRlg",
    "era": "ancient",
    "wave": 3
   },
@@ -748,7 +748,7 @@
    ],
    "section": "war",
    "series": null,
-   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "url": "https://www.youtube.com/watch?v=i8fIgFFXWgU",
    "era": "modern",
    "wave": 3
   },
@@ -1453,13 +1453,10 @@
  ],
  "coming_soon": {
   "medieval": [
-   "How to Survive a Medieval Winter",
-   "Why It Sucked to Be a Medieval Assassin"
+   "How to Survive a Medieval Winter"
   ],
   "war": [
-   "Napoleon",
-   "Alexander the Great",
-   "Julius Caesar Parts 1 to 5"
+   "Julius Caesar Parts 2 to 5"
   ],
   "myths": [
    "Atlantis",
@@ -1476,6 +1473,10 @@
  },
  "watch": [
   "14-great-war",
-  "35-jesus-01-god-of-abraham"
+  "35-jesus-01-god-of-abraham",
+  "20-caesar-1",
+  "56-medieval-assassin",
+  "26-napoleon",
+  "06-alexander"
  ]
 }
