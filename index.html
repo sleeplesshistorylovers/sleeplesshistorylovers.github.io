@@ -1,10 +1,390 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sleepless History Lovers</title>
-<style>body{margin:0;background:#0d1b2a;color:#e8e6e1;font:18px/1.6 Georgia,serif}main{max-width:640px;margin:0 auto;padding:64px 20px}h1{font-weight:normal;font-size:34px;margin:0 0 12px}a{color:#c9b37e}footer{margin-top:48px;font-size:14px;color:#9aa5b1}</style></head>
-<body><main>
-<h1>Sleepless History Lovers</h1>
-<p>Calm, true history stories to fall asleep to. Long, gentle narrations of real people and real places, with soft rain or a crackling fire in the background.</p>
-<p><a href="https://www.youtube.com/@sleeplesshistorylovers">Listen on YouTube</a></p>
-<footer><a href="privacy.html">Privacy policy</a> &middot; &copy; Sleepless History Lovers</footer>
-</main></body></html>
+<title>Sleepless History Lovers | Learn History, Sleep Well</title>
+<meta name="description" content="True stories from the past, told gently, with a quiet sound underneath. Curious enough to hold you. Calm enough to let you go.">
+<meta name="theme-color" content="#04070f">
+<link rel="icon" href="logo-180.png" type="image/png"><link rel="apple-touch-icon" href="logo-180.png">
+<link rel="preload" href="fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" type="image/webp" media="(max-width:760px)" imagesrcset="hero/bed-1024.webp 1024w, hero/bed-1536.webp 1536w, hero/bed-2048.webp 2048w" imagesizes="190vw" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" media="(min-width:761px)" imagesrcset="hero/bed-2048.webp 2048w, hero/bed-3072.webp 3072w, hero/bed-4096.webp 4096w" imagesizes="(min-aspect-ratio:1704/1000) 100vw, 170.4vh" fetchpriority="high">
+<meta property="og:title" content="Sleepless History Lovers"><meta property="og:description" content="True stories from the past, told gently, with a quiet sound underneath."><meta property="og:image" content="hero/bed-1536.jpg"><meta property="og:type" content="website">
+<script>document.documentElement.className='js'</script>
+<style>
+@font-face{font-family:"Cormorant";src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant";src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant";src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2");font-weight:500;font-style:italic;font-display:swap}
+:root{--night:#04070f;--deep:#0a1228;--ink:#efe9dc;--soft:#b3bbd0;--mute:#8590ad;--gold:#d8b25e;--gold2:#f0d595;--rain:#9fc0ff;--fire:#ffb27a;--glass2:rgba(6,10,24,.8);--line:rgba(214,222,255,.14);--gline:rgba(216,178,94,.38);
+ --disp:"Cormorant","Cormorant Garamond",Georgia,serif;--serif:Georgia,"Iowan Old Style","Palatino Linotype",serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;--ease:cubic-bezier(.22,.7,.2,1);--navh:0px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--night);scrollbar-color:#2a3558 var(--night);caret-color:var(--gold)}
+body{background:radial-gradient(1100px 700px at 85% 0%,#101c4a40,transparent 65%),radial-gradient(900px 900px at 0% 55%,#17114035,transparent 60%),var(--night);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+#stars{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main,footer,.nav{position:relative;z-index:1}
+a{color:inherit}
+::selection{background:#d8b25e55;color:#fff8e6}
+img{display:block}
+ul{list-style:none}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:4px;border-radius:10px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:16px;top:-60px;z-index:50;background:var(--gold);color:#1a1405;padding:10px 16px;border-radius:10px;font:700 14px var(--sans);text-decoration:none}.skip:focus{top:16px}
+h1,h2,h3,h4{font-family:var(--disp);font-weight:600;letter-spacing:-.005em;text-wrap:balance}
+em{font-style:italic;font-family:var(--disp);font-weight:500;color:var(--gold2)}
+/* nav */
+.nav{position:fixed;top:12px;left:16px;right:16px;max-width:1420px;margin:0 auto;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:12px;font:500 14px var(--sans);white-space:nowrap;pointer-events:none}
+.nav>*{pointer-events:auto}
+.nav:before{content:"";position:absolute;z-index:-1;top:-14px;left:50%;width:100vw;height:calc(var(--navh) + 14px);transform:translateX(-50%);background:var(--night);box-shadow:0 1px 0 var(--line);opacity:0;transition:opacity .5s;pointer-events:none}
+.nav.solid:before{opacity:1}
+.pillbox{display:flex;align-items:center;gap:24px;padding:7px 8px 7px 9px;border-radius:999px;background:rgba(8,13,30,.6);border:1px solid var(--line);backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);box-shadow:0 10px 40px #0007;transition:background .5s}
+.nav.solid .pillbox{background:rgba(6,10,24,.9)}
+.brand{gap:11px;padding-right:20px;text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:50%;border:1px solid var(--gline)}
+.bt{display:flex;flex-direction:column;line-height:1.08}
+.bn{font:600 18px var(--disp);letter-spacing:.01em;color:var(--ink)}
+.tg{font:italic 500 15px var(--disp);letter-spacing:.02em;color:var(--gold2)}
+.nav a.l{color:var(--soft);text-decoration:none;transition:color .3s;padding:6px 0}.nav a.l:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;font:700 15px var(--sans);text-decoration:none;padding:13px 26px;border-radius:999px;background:var(--gold);color:#1b1505;box-shadow:0 8px 22px #0009,inset 0 1px 0 #fff6;transition:transform .35s var(--ease),box-shadow .35s,background .35s}
+.btn:hover{transform:translateY(-2px);background:var(--gold2);box-shadow:0 14px 30px #000a,inset 0 1px 0 #fff8}
+.btn:active{transform:translateY(0) scale(.98);transition-duration:.12s}
+.btn.ghost{background:rgba(8,13,30,.4);color:var(--ink);border:1px solid var(--gline);box-shadow:none}
+.btn.ghost:hover{background:rgba(216,178,94,.14);border-color:var(--gold)}
+.btn svg{width:18px;height:18px}
+.nav .btn .xs{display:inline}.nav .btn{padding:9px 18px;font-size:13px;min-height:40px}
+/* hero: the painting in depth (static <img> paints first; the Three.js depth scene fades in over it) */
+.hero{--aw:max(100vw,calc(100svh * 1.704));--ah:calc(var(--aw) * .5869);--lift:max(calc(var(--ah) * -.10),min(0px,calc(100svh - var(--ah) * .48 - 330px)));position:relative;height:100svh;min-height:max(600px,calc(var(--ah) * .48 + var(--lift) + 330px));max-height:1200px;overflow:hidden;background:var(--night)}
+.h-art{--tx:calc(-50% + var(--aw) * .017);position:absolute;left:50%;top:var(--lift);width:var(--aw);aspect-ratio:1554/912;transform:translateX(var(--tx));overflow:hidden}
+.h-art picture,.h-art img{position:absolute;inset:0;width:100%;height:100%}
+.h-art img{object-fit:cover;transform:scale(1.03);transform-origin:54% 30%}
+.h-gl{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity 1.6s var(--ease)}
+.h-gl.on{opacity:1}
+.h-rain{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none;opacity:0;transition:opacity 1.2s var(--ease)}
+.h-rain.on{opacity:1}
+.h-edge{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(to right,var(--night),transparent 6%,transparent 94%,var(--night)),linear-gradient(to bottom,transparent 72%,var(--night) 99%)}
+.h-shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(to bottom,#04070f99 0%,transparent 13%,transparent 50%,#04070fa8 66%,#04070fe6 84%,var(--night) 100%)}
+.hero-copy{position:absolute;left:0;right:0;bottom:0;z-index:3;text-align:center;padding:0 24px clamp(30px,5vh,56px)}
+.hero h1{font-size:clamp(48px,6.4vw,100px);line-height:.96;letter-spacing:-.015em;text-shadow:0 2px 3px #0009,0 10px 50px #000c}
+.hero p.sub{font-size:clamp(17px,1.4vw,21px);color:#e2e6f0;margin:14px auto 22px;max-width:44ch;text-wrap:balance;text-shadow:0 1px 2px #000,0 2px 18px #000}
+.hero .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.facts{display:flex;gap:8px 26px;justify-content:center;flex-wrap:wrap;margin-top:22px;font:500 14px var(--sans);color:#cfd5e4;list-style:none}
+.facts li{display:flex;align-items:center;gap:9px}
+.facts li:before{content:"";width:5px;height:5px;border-radius:50%;background:var(--gold)}
+html.js .hero-copy>*{animation:rise 1.4s var(--ease) both}
+html.js .hero-copy>:nth-child(2){animation-delay:.12s}html.js .hero-copy>:nth-child(3){animation-delay:.22s}html.js .hero-copy>:nth-child(4){animation-delay:.32s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+/* short, wide screens (e.g. a 3440x1440 ultrawide at 2x = 1720x720): smaller headline, 2-line subline, art lifted so the faces stay clear of the words */
+@media(min-width:761px) and (min-aspect-ratio:16/10) and (max-height:860px){
+ .hero{--lift:max(calc(var(--ah) * -.16),min(0px,calc(100svh - var(--ah) * .50 - 300px)))}
+ .hero h1{font-size:min(6.4vw,10vh)}
+ .hero p.sub{max-width:62ch;margin:10px auto 18px}
+ .facts{margin-top:14px}
+ .hero-copy{padding-bottom:clamp(20px,3.5vh,40px)}
+}
+/* Rathna 12/6 round 3: big name on top, tagline on the headboard, logo at Lincoln's feet (positions are % of the picture so they move with it) */
+.h-logo{position:absolute;z-index:4;left:88.4%;top:90.7%;width:5.2%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:url(logo-96.webp) center/cover;box-shadow:0 0 0 1px rgba(216,178,94,.55),0 2px 14px #000b;opacity:.92;pointer-events:none}
+.hero .cta button.btn{cursor:pointer;font:inherit}
+.nav{opacity:0;pointer-events:none;transition:opacity .5s}.nav.solid{opacity:1}.nav.solid>*{pointer-events:auto}
+/* Rathna 12/6 round 4: whole bed visible; name + tagline + buttons sit just under the sleepers' feet */
+.hero .tagline{font:italic 500 clamp(26px,2.6vw,42px)/1.1 var(--disp);color:var(--gold2);margin:10px 0 0;text-shadow:0 2px 3px #000b,0 8px 30px #000d}
+.hero .tagline em{color:#fff0c8}
+/* Rathna 12/6 final: bed fills the screen; name over tagline over buttons sit low, over the blankets, and fade out slowly on scroll */
+@media(min-width:761px){.hero-copy{padding-bottom:clamp(18px,3.5vh,40px)}.hero h1{font-size:clamp(44px,5.2vw,88px);margin:0}.hero .tagline{margin:2px 0 0;font-size:clamp(24px,2.3vw,38px)}.hero .cta{margin-top:14px}.hero p.sub,.hero .facts{display:none}.hero .hold{font:italic 500 clamp(16px,1.35vw,21px)/1.3 var(--serif);color:#e8e2d2;margin:10px 0 0;text-shadow:0 1px 2px #000,0 2px 16px #000}.hero .cta{margin-top:12px}.h-shade{background:linear-gradient(to bottom,#04070f77 0%,transparent 12%,transparent 58%,#04070fb0 76%,#04070fe6 90%,var(--night) 100%)}}
+[data-hero^=webgl] .h-rain{display:none}
+.soon{margin:30px 0 0;padding:22px 26px;border:1px dashed var(--gline);border-radius:18px;background:rgba(216,178,94,.06);color:var(--gold2);font:600 clamp(20px,2vw,26px) var(--disp);text-align:center}
+.tile .era{font:600 12px var(--sans);letter-spacing:.1em;color:var(--gold);text-transform:uppercase}
+.tile .row{gap:10px;margin-top:4px}
+.reel{padding:60px 0 20px}.reel-h{font-size:clamp(32px,3.4vw,48px);color:#fff8ea;margin-bottom:22px;text-align:center}.reel-v{display:block;width:100%;max-width:1100px;margin:0 auto;border-radius:20px;box-shadow:0 30px 80px #000c,0 0 0 1px var(--gline);background:#000}.reel-p{text-align:center;color:var(--soft);margin-top:14px;font:15px var(--sans)}
+.era-h{font:600 clamp(26px,2.4vw,34px)/1.1 var(--disp);color:var(--gold2);margin:44px 0 18px;padding-bottom:8px;border-bottom:1px solid var(--gline)}
+.era-h:first-of-type{margin-top:8px}.era-h.hide{display:none}
+/* sections */
+.wrap{max-width:1380px;margin:0 auto;padding-left:28px;padding-right:28px}
+section{padding:110px 0 30px}
+h2{font-size:clamp(34px,4vw,54px);line-height:1.06;margin-bottom:14px}
+.lead{color:var(--soft);font-size:19px;max-width:62ch;text-wrap:pretty}
+/* why */
+.intro{text-align:center;padding-top:84px}
+.intro h2{max-width:900px;margin:0 auto 10px}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);margin-top:50px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:left}
+.pillar{padding:32px 34px 34px}
+.pillar+.pillar{border-left:1px solid var(--line)}
+.pillar svg{width:30px;height:30px;color:var(--gold);margin-bottom:14px}
+.pillar h3{font-size:26px;line-height:1.15;margin-bottom:8px}
+.pillar p{color:var(--soft);font-size:17px}
+/* featured: tonight */
+.tonight{padding-top:110px}
+.tonight-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:26px}
+.feat-media{position:relative;display:block;text-decoration:none;color:inherit;border-radius:22px;overflow:hidden;box-shadow:0 40px 100px #000c,0 0 0 1px var(--gline);margin:0}
+.feat-media .frame{aspect-ratio:16/9}
+.feat-media{display:grid;grid-template-columns:1.8fr 1fr;background:#0b1328}
+.feat-media .frame{aspect-ratio:16/9}
+.fcap{display:flex!important;flex-direction:column;justify-content:center;padding:32px 34px!important;border-top:0!important;border-left:1px solid var(--line)!important}
+.fcap .row{margin-top:18px}
+.newest{align-self:flex-start;font:700 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#1a1405;background:var(--gold);border-radius:999px;padding:5px 12px;margin-bottom:12px}
+.fcap .go{margin:22px 0 0}
+.ftitle{display:block;font:600 clamp(34px,3.4vw,52px)/1 var(--disp);margin:6px 0 6px}
+.fsub{display:block;color:#c9cfdd;font-size:17px;line-height:1.4}
+.go{display:inline-flex;align-items:center;gap:8px;font:600 14px var(--sans);color:var(--gold2)}
+.go svg{width:28px;height:28px;padding:7px;border-radius:50%;border:1px solid var(--gline);transition:transform .5s var(--ease),background .5s}
+.feat-media:hover .go svg,.feat-media:focus-visible .go svg{background:var(--gold);color:#1a1405}
+/* stories: genre bar + sections */
+.stories-intro{padding-top:110px}
+.stories-intro p{margin-top:10px}
+.stories-intro .snd-w{font-weight:700;font-family:var(--sans);font-size:.95em}
+.stories-intro .r{color:var(--rain)}.stories-intro .f{color:var(--fire)}
+.gbar{position:sticky;top:var(--navh);z-index:20;margin-top:30px;padding:10px 0;background:var(--night);box-shadow:0 14px 24px -10px #04070f;border-bottom:1px solid var(--line)}
+.gbar-in{display:flex;flex-wrap:wrap;gap:8px;max-width:1380px;margin:0 auto;padding:2px 28px}
+.fsub{position:fixed;right:22px;bottom:22px;z-index:40;padding:12px 22px;border-radius:999px;background:var(--gold);color:#1a1405;font:700 14px var(--sans);text-decoration:none;box-shadow:0 10px 36px #000c,0 0 0 1px rgba(255,255,255,.15);opacity:0;transform:translateY(14px);pointer-events:none;transition:opacity .5s,transform .5s}.fsub.on{opacity:1;transform:none;pointer-events:auto}.fsub:hover{background:var(--gold2)}
+.gsub{margin-left:auto;display:inline-flex;align-items:center;min-height:44px;padding:8px 20px;border-radius:999px;background:var(--gold);color:#1a1405;font:700 14px var(--sans);text-decoration:none;border:1px solid var(--gold)}.gsub:hover{background:var(--gold2)}
+.gbar button{cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--ink);background:rgba(14,22,46,.82);border:1px solid var(--line);border-radius:999px;flex:none;padding:8px 12px;font:600 14px var(--sans);letter-spacing:0;transition:background .3s,border-color .3s,color .3s,transform .3s var(--ease)}
+.gbar .gabout{display:inline-flex;align-items:center;min-height:44px;color:var(--gold2);background:transparent;border:1px solid var(--gline);border-radius:999px;flex:none;padding:8px 14px;font:600 14px var(--sans);text-decoration:none}.gbar .gabout:hover{border-color:var(--gold)}.about-sign{color:var(--gold2);margin-bottom:0}html{scroll-padding-top:70px}
+.gbar button:hover{border-color:var(--gold);transform:translateY(-1px)}
+.gbar button:active{transform:scale(.97)}
+.gbar button .n{font-weight:500;font-size:12px;color:var(--mute);min-width:1.4em;text-align:center}
+.gbar button[aria-pressed=true]{background:var(--gold);color:#1a1405;border-color:var(--gold)}
+.gbar button[aria-pressed=true] .n{color:#4a3a12}
+.status{max-width:1380px;margin:2px auto 0;padding:0 28px;font:500 14px var(--sans);color:var(--soft);min-height:22px}
+#stories{scroll-margin-top:calc(var(--navh) + 70px)}
+.genre{padding:56px 0 10px;scroll-margin-top:calc(var(--navh) + 80px)}
+.genre>h2{position:relative;font-size:clamp(42px,4.8vw,64px);color:#fff8ea;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:26px}
+.genre>h2:after{content:"";position:absolute;left:0;bottom:-2px;width:110px;height:3px;border-radius:2px;background:var(--gold)}
+.series{margin:52px 0 0}
+.series h3{position:relative;display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;padding-left:20px;font-size:clamp(32px,3vw,42px);color:#fbf4e4;margin-bottom:20px;line-height:1.08}
+.series h3:before{content:"";position:absolute;left:0;top:.12em;bottom:.12em;width:5px;border-radius:3px;background:linear-gradient(var(--gold2),var(--gold))}
+.series h3 .pill{font:600 14px/1 var(--sans);letter-spacing:.03em;color:var(--gold2);background:rgba(216,178,94,.13);border:1px solid rgba(240,213,149,.6);border-radius:999px;padding:7px 13px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.grid+.series,.series+.grid{margin-top:40px}
+.genre>.grid+.grid{margin-top:28px}
+.tile.hide,.series.hide,.genre.hide{display:none}
+
+.tl{position:relative;display:block;text-decoration:none;color:inherit;border-radius:20px;overflow:hidden;background:#0a1228;box-shadow:0 18px 50px #0008;border:1px solid var(--line);transition:transform .6s var(--ease),box-shadow .6s var(--ease),border-color .6s}
+.tl:hover,.tl:focus-visible{transform:translateY(-2px);box-shadow:0 30px 70px #000b;border-color:var(--gline)}
+.frame{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:#0a1228}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* the card motion canvas (one shared WebGL canvas, moved into whichever card is playing) */
+.cardtag{position:absolute;left:12px;top:11px;z-index:2;font:italic 600 15px var(--disp);color:#f6e7bf;background:rgba(5,9,20,.55);border:1px solid rgba(240,213,149,.35);border-radius:999px;padding:3px 11px 4px;letter-spacing:.02em;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);pointer-events:none}
+.wm{position:absolute;right:10px;bottom:10px;z-index:2;width:34px;height:34px;border-radius:50%;background:url(logo-96.webp) center/cover;opacity:.88;box-shadow:0 0 0 1px rgba(216,178,94,.5),0 2px 10px #000a;pointer-events:none}
+.feat-media .wm{width:46px;height:46px;right:14px;bottom:14px}
+.fx-gl{position:absolute;inset:0;z-index:1;width:100%;height:100%;display:block;opacity:0;transition:opacity .6s var(--ease);pointer-events:none}
+.fx-gl.on{opacity:1}
+/* CSS fallback when WebGL is not available: slow one-way drift + one light sweep + vignette */
+.nogl .fx .frame img{transform:scale(1.1) translate(-3%,-.4%);transition:transform 18s cubic-bezier(.2,.6,.3,1)}
+.nogl .frame img{transition:transform .8s var(--ease)}
+.nogl .frame:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 55%,#0008 100%);opacity:0;transition:opacity 1.2s}
+.nogl .fx .frame:after{opacity:1}
+.nogl .frame:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(110deg,transparent 40%,#fff3dc1c 50%,transparent 60%);transform:translateX(-120%)}
+.nogl .fx .frame:before{transform:translateX(120%);transition:transform 6s ease-in-out 1s}
+.glass{background:var(--glass2);border:1px solid var(--line);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);border-radius:14px;box-shadow:inset 0 1px 0 #ffffff14}
+.cap{position:relative;display:block;padding:9px 16px 11px;background:#0b1328;border-top:1px solid var(--line)}
+.era{display:block;font:600 11.5px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.ttl{font-size:22px;line-height:1.08;margin:2px 0 0}
+.cap p{color:#c9cfdd;font-size:14px;line-height:1.3}
+.row{display:flex;align-items:center;gap:12px;margin-top:6px;flex-wrap:wrap}
+.len{font:500 13px var(--sans);color:#c9cfdd}
+.snd{display:inline-flex;align-items:center;gap:7px;font:600 12.5px var(--sans);color:#cddcff;border:1px solid var(--line);border-radius:999px;padding:3px 11px 3px 9px;background:#ffffff0a}
+.snd:before{content:"";width:6px;height:6px;border-radius:50%;background:#8fb0ff}
+.snd[data-snd=fire]{color:#ffd7a8}.snd[data-snd=fire]:before{background:#ff9f55}
+.more{margin-top:56px;text-align:center}
+/* faq */
+.faq{display:grid;grid-template-columns:1fr 1.6fr;gap:56px;align-items:start}
+details{border-bottom:1px solid var(--line)}
+details:first-child{border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 4px;font:600 24px/1.2 var(--disp)}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";flex:none;width:11px;height:11px;margin:-6px 6px 0 0;border-right:1.5px solid var(--gold);border-bottom:1.5px solid var(--gold);transform:rotate(45deg);transition:transform .5s var(--ease),margin .5s var(--ease)}
+details[open] summary:after{transform:rotate(225deg);margin-top:6px}
+details p{color:var(--soft);padding:0 4px 24px;max-width:620px}
+details a{color:var(--gold2);text-underline-offset:3px}
+/* ending */
+.end{position:relative;text-align:center;padding:140px 24px 110px;overflow:hidden}
+.end:before{content:"";position:absolute;left:50%;bottom:-40%;width:160%;aspect-ratio:3/1;transform:translateX(-50%);background:radial-gradient(closest-side,#16245a66,transparent);pointer-events:none}
+.moon{position:relative;width:132px;height:132px;margin:0 auto 36px;border-radius:50%;background:url(logo-264.webp) center/cover;box-shadow:0 0 0 1px var(--gline),0 0 80px 20px #a9b8ff22}
+.end h2{position:relative;font-size:clamp(38px,5vw,68px);max-width:860px;margin:0 auto}
+.end p{position:relative;color:var(--soft);margin:18px auto 32px;max-width:520px;font-size:19px}
+.end .btn{position:relative}
+footer{border-top:1px solid var(--line);padding:34px 28px 56px;color:var(--mute);font:13.5px/1.75 var(--sans)}
+footer .f{max-width:1380px;margin:0 auto;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer .note{max-width:620px;color:var(--soft);font-size:15px}
+footer nav{display:flex;gap:22px}footer a{color:var(--soft);text-decoration:none;padding:10px 0;display:inline-block}footer a:hover{color:var(--ink)}
+/* Rathna 12/6 round 7: Start here row, Tonight's story button, quiet subscribe line, scroll reveal */
+.start{padding-top:64px}
+.start h2{font-size:clamp(30px,3.2vw,44px);color:#fff8ea;text-align:center;margin-bottom:24px}
+.sh-row{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.sh-a{display:flex;flex-direction:column;height:100%;text-decoration:none;color:inherit;border-radius:18px;overflow:hidden;background:#0b1328;border:1px solid var(--line);box-shadow:0 18px 50px #0008;transition:transform .6s var(--ease),border-color .6s}
+.sh-a:hover,.sh-a:focus-visible{transform:translateY(-2px);border-color:var(--gline)}
+.sh-a .frame img{transition:transform 1.2s var(--ease)}.sh-a:hover .frame img{transform:scale(1.04)}
+.sh-c{display:flex;flex-direction:column;gap:3px;padding:14px 18px 16px;flex:1}
+.kick{align-self:flex-start;font:700 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold2)}
+.sh-t{font:600 26px/1.08 var(--disp);color:#fbf4e4}
+.sh-w{color:#c9cfdd;font-size:15px;line-height:1.35}
+.sh-c .row{margin-top:auto;padding-top:8px}
+.gobtn{min-height:44px;padding:8px 10px 8px 22px;border-radius:999px;background:var(--gold);color:#1a1405!important;font-weight:700!important;font-size:15px!important;box-shadow:0 8px 22px #0009,inset 0 1px 0 #fff6;transition:background .35s}
+.gobtn svg{border-color:#1a140533!important}
+.feat-media:hover .gobtn{background:var(--gold2)}
+.feat-media .frame>img,.feat-media .frame>.fx-gl{transform:translate3d(0,var(--py,0px),0) scale(1.08)}
+.moreof{margin:26px 0 0;text-align:center}
+.moreof a{display:inline-block;padding:10px 4px;color:var(--gold);font:600 15px var(--sans);text-decoration:none;border-bottom:1px solid rgba(216,178,94,.35);transition:color .3s,border-color .3s}
+.moreof a:hover{color:var(--gold2);border-color:var(--gold2)}
+html.rvon .rv{opacity:0;transform:translateY(18px)}
+html.rvon .rv.in{opacity:1;transform:none;transition:opacity .5s var(--ease) var(--rd,0ms),transform .5s var(--ease) var(--rd,0ms)}
+.sndbtn{position:absolute;left:8px;bottom:8px;z-index:5;padding:7px 12px;border-radius:999px;background:var(--gold);color:#1a1405;font:700 13px var(--sans);cursor:pointer;box-shadow:0 6px 16px #000a}
+.tile .clipv,.sh .clipv,.feat-media .clipv{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s var(--ease)}.tile .clipv.on,.sh .clipv.on,.feat-media .clipv.on{opacity:1}.sh .frame,.feat-media .frame{position:relative;overflow:hidden}@media(max-width:900px){.sh .clipv.on{object-fit:contain;background:#04070f}}
+@media(max-width:900px){.sh-row{grid-template-columns:1fr;gap:14px}.sh-a{flex-direction:row}.sh-a .frame{flex:0 0 42%;aspect-ratio:auto;min-height:118px}.sh-c{padding:10px 14px 12px}.sh-t{font-size:22px}.sh-w{font-size:14px}.sh-a .wm{width:24px;height:24px;right:6px;bottom:6px}.sh-a .cardtag{font-size:11px;left:6px;top:6px;padding:1px 7px 2px}}
+@media(max-width:760px){.start{padding-top:40px}.start h2{font-size:30px;margin-bottom:16px}}
+.tgrid{display:grid;grid-template-columns:1fr;gap:22px;align-items:stretch}
+.tgrid:has(.short){grid-template-columns:1fr 236px}
+.tgrid .feat-media .frame{aspect-ratio:auto;height:100%;min-height:300px}
+.short{margin:0;display:flex;flex-direction:column;gap:8px}
+.snd-try{display:flex;gap:12px;justify-content:flex-start;flex-wrap:wrap;margin:18px 0 6px}.snd-try .btn{cursor:pointer;font:inherit;font-weight:600}.snd-try .btn[aria-pressed="true"]{border-color:var(--gold);color:var(--gold2)}
+.about{padding-top:84px;text-align:center}.about h2{margin-bottom:28px}.about-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center;max-width:1100px;margin:0 auto;text-align:left}.about-fig{margin:0}.about-cap{margin-top:12px;font:italic 500 16px/1.4 var(--serif);color:var(--soft);text-align:center}.about-ask{font:600 16px var(--sans);color:var(--gold2);margin:22px 0 0}.about-img{width:100%;height:auto;border-radius:22px;box-shadow:0 30px 70px #000c,0 0 0 1px var(--gline)}.about-p{font:italic 500 clamp(19px,1.8vw,25px)/1.5 var(--serif);color:#e8e2d2;margin:0 0 18px}@media(max-width:900px){.about-grid{grid-template-columns:1fr;gap:24px}}
+.short{position:relative}.short-snd{position:absolute;left:50%;bottom:64px;transform:translateX(-50%);z-index:3;padding:10px 18px;border-radius:999px;border:0;background:var(--gold);color:#1a1405;font:700 14px var(--sans);cursor:pointer;box-shadow:0 10px 30px #000b}.short-snd[hidden]{display:none}
+.short-v{display:block;width:100%;aspect-ratio:9/16;height:auto;border-radius:22px;background:#000;box-shadow:0 30px 70px #000c,0 0 0 1px var(--gline);object-fit:cover}
+.short figcaption{text-align:center;font:600 15px var(--sans);color:#fff;margin-top:10px}
+@media(max-width:900px){.tgrid:has(.short){grid-template-columns:1fr}.tgrid .feat-media .frame{aspect-ratio:16/9;height:auto;min-height:0}.short{width:min(300px,78vw);margin:0 auto}}
+@media(max-width:760px){.tgrid .feat-media .frame{aspect-ratio:4/3}}
+/* tablet + phone */
+@media(max-width:900px){.feat-media{grid-template-columns:1fr}.feat-media .frame{aspect-ratio:16/9;min-height:0}.fcap{border-left:0!important;border-top:1px solid var(--line)!important;padding:20px 22px 22px!important}.pillars{grid-template-columns:1fr}.pillar+.pillar{border-left:0;border-top:1px solid var(--line)}.faq{grid-template-columns:1fr;gap:24px}.grid{gap:22px}}
+@media(max-width:640px){.grid{grid-template-columns:1fr}}
+@media(max-width:760px){
+ :root{--navh:60px}
+ body{font-size:17px}
+ .nav{top:10px;left:10px;right:10px;gap:8px}.nav a.l{display:none}.pillbox{padding:5px 6px 5px 6px;gap:12px}.brand{gap:9px;padding-right:12px}.brand img{width:32px;height:32px}.bn{font-size:16px}.tg{font-size:14px}.nav .btn{padding:8px 14px}.nav .btn .xs{display:none}
+ .hero{height:auto;max-height:none;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end}
+ .h-art{top:56px;width:190vw;--lift:0px;--tx:-47%}
+ .h-edge{background:linear-gradient(to bottom,transparent 70%,var(--night) 99%)}
+ .h-shade{background:linear-gradient(to bottom,#04070f90 0%,transparent 9%,transparent calc(56px + 66vw),#04070fd0 calc(56px + 104vw),var(--night) calc(56px + 112vw))}
+ .hero-copy{position:relative;padding:calc(56px + 88vw) 20px 24px}
+ .hero h1{font-size:clamp(44px,12.5vw,58px)}
+ .hero p.sub{font-size:17px;margin:12px auto 20px}
+ .hero .cta .btn{flex:1 1 100%}
+ .facts{flex-direction:column;align-items:center;gap:4px;margin-top:16px}
+ section{padding:80px 0 20px}
+ .wrap{padding-left:20px;padding-right:20px}
+ .intro{padding-top:56px}.pillars{margin-top:34px}.pillar{padding:24px 4px}
+ .tonight,.stories-intro{padding-top:80px}
+ .feat-media{border-radius:16px}
+ .feat-media .frame{aspect-ratio:4/3}
+ .ftitle{font-size:34px}
+ /* the genre bar wraps onto two rows; the counts move to the status line */
+ .gbar{padding:8px 0}
+ .gbar-in{padding:0 14px;gap:6px}
+ .gbar button{font-size:14px;padding:7px 12px;min-height:40px}
+ .gbar button .n{display:none}
+ .status{padding:0 20px}
+ .genre{padding-top:40px}
+ .series h3{font-size:31px;padding-left:16px}
+ .series h3 .pill{font-size:13px;padding:6px 11px}
+ .tl .cap{padding:12px 16px 14px}
+ .wm{width:28px;height:28px;right:8px;bottom:8px}
+ .ttl{font-size:23px}
+ .cap p{font-size:14.5px}
+ .row{margin-top:6px}
+ summary{font-size:21px;padding:20px 2px}
+ .end{padding:100px 20px 80px}
+}
+@media(max-width:760px){.gbar-in{gap:5px 5px;padding:0 10px}.gbar button{font-size:13px;padding:6px 9px;min-height:40px;letter-spacing:-.01em}}
+footer{padding-bottom:96px}
+@media(max-width:380px){.gbar-in{padding:0 8px;gap:5px}.gbar button{font-size:13px;padding:6px 9px;letter-spacing:-.01em}}
+@media(prefers-reduced-motion:reduce){
+ html.js .hero-copy>*{animation:none}
+ .tl,.btn,.gbar button,.go svg{transition:none}
+ .tl:hover,.btn:hover{transform:none}
+ .sh-a,.sh-a .frame img{transition:none}.sh-a:hover,.sh-a:hover .frame img{transform:none}
+}
+/* Rathna 12/6: sound names always in their own color - rain blue, fire orange (chips + Hear buttons) */
+[data-f=rain],.snd-try [data-try=rain]{color:var(--rain)!important}[data-f=fire],.snd-try [data-try=fire]{color:var(--fire)!important}
+.cap .ttl{display:inline}.cap .sub{display:inline;margin:0 0 0 10px;font:italic 400 17px var(--serif,Georgia,serif);color:var(--soft);line-height:1.25}.cap .sub:before{content:"- "}.cap .row{margin-top:6px}
+</style></head><body>
+<a class="skip" href="#stories">Skip to the stories</a>
+<canvas id="stars" aria-hidden="true"></canvas>
+
+<main id="main">
+<section class="hero" id="top" data-hero="static" aria-label="Introduction">
+ <div class="h-art" id="hart">
+  <picture>
+   <source media="(max-width:760px)" type="image/webp" srcset="hero/bed-1024.webp 1024w, hero/bed-1536.webp 1536w, hero/bed-2048.webp 2048w" sizes="190vw">
+   <source type="image/webp" srcset="hero/bed-2048.webp 2048w, hero/bed-3072.webp 3072w, hero/bed-4096.webp 4096w" sizes="(min-aspect-ratio:1704/1000) 100vw, 170.4vh">
+   <img src="hero/bed-2048.jpg" srcset="hero/bed-1024.jpg 1024w, hero/bed-1536.jpg 1536w, hero/bed-2048.jpg 2048w, hero/bed-3072.jpg 3072w, hero/bed-4096.jpg 4096w" sizes="(max-width:760px) 190vw, (min-aspect-ratio:1704/1000) 100vw, 170.4vh" alt="A painting of Napoleon, the Buddha, Jesus and Abraham Lincoln asleep in one candlelit bed beneath a moonlit window" width="2048" height="1202" fetchpriority="high" id="heroimg">
+  </picture>
+  <div class="h-edge" aria-hidden="true"></div>
+  <canvas class="h-rain" id="hrain" width="1024" height="601" aria-hidden="true"></canvas>
+  <span class="h-logo" aria-hidden="true"></span>
+ </div>
+ <div class="h-shade" aria-hidden="true"></div>
+ <div class="hero-copy">
+  <h1>Sleepless History Lovers</h1>
+  <p class="tagline">Learn History, <em>Sleep Well</em></p>
+  <p class="hold">Curious enough to hold you. Calm enough to let you go.</p>
+    <div class="cta"><a class="btn" href="https://www.youtube.com/@SleeplessHistoryLovers?sub_confirmation=1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15V9l5.8 3-5.8 3Z"/></svg>Subscribe on YouTube</a><button type="button" class="btn ghost" data-pick="rain">Soft Rain stories</button><button type="button" class="btn ghost" data-pick="fire">Crackling Fire stories</button></div>
+  <p class="sub">True stories from the past, told gently, with a quiet sound underneath.</p>
+  <ul class="facts"><li>Free on YouTube</li><li>About two hours per story</li><li>18 minutes of quiet sound at the end</li><li>No mid-roll ads</li></ul></div>
+</section>
+<section class="wrap start" id="start" aria-labelledby="start-h">
+ <h2 id="start-h">New here? Start with one of these</h2>
+ <ul class="sh-row"><li class="sh" data-clip="video/hover/14-great-war.mp4"><a class="sh-a" href="https://www.youtube.com/watch?v=jj0BzU71WPM" target="_blank" rel="noopener"><span class="frame"><img src="posters/14-great-war-720.webp" srcset="posters/14-great-war-360.webp 360w, posters/14-great-war-720.webp 720w" sizes="(max-width:900px) 42vw, 440px" alt="" width="720" height="405" loading="lazy" decoding="async"><span class="wm" aria-hidden="true"></span><span class="cardtag" aria-hidden="true">Learn History, Sleep Well</span></span><span class="sh-c"><span class="kick">Tonight</span><span class="sh-t">The Great War</span><span class="sh-w">1914 to 1918, told quietly.</span><span class="row"><span class="len">2 hr 7 min</span><span class="snd" data-snd="rain">Soft rain</span></span><span class="sr"> (opens YouTube in a new tab)</span></span></a></li><li class="sh" data-clip="video/hover/35-jesus-01-god-of-abraham.mp4"><a class="sh-a" href="https://www.youtube.com/watch?v=hSICWlnymag" target="_blank" rel="noopener"><span class="frame"><img src="posters/35-jesus-01-god-of-abraham-720.webp" srcset="posters/35-jesus-01-god-of-abraham-360.webp 360w, posters/35-jesus-01-god-of-abraham-720.webp 720w" sizes="(max-width:900px) 42vw, 440px" alt="" width="720" height="405" loading="lazy" decoding="async"><span class="wm" aria-hidden="true"></span><span class="cardtag" aria-hidden="true">Learn History, Sleep Well</span></span><span class="sh-c"><span class="kick">Series</span><span class="sh-t">Jesus Pt1</span><span class="sh-w">The Jesus story, from Part 1.</span><span class="row"><span class="len">2 hr 26 min</span><span class="snd" data-snd="rain">Soft rain</span></span><span class="sr"> (opens YouTube in a new tab)</span></span></a></li></ul>
+</section>
+<section class="wrap intro" id="why">
+ <h2>Made for history lovers with sleepless souls</h2>
+ <div class="pillars">
+  <div class="pillar"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6h14a4 4 0 0 1 4 4v16H10a4 4 0 0 1-4-4z"/><path d="M6 22a4 4 0 0 1 4-4h14M11 11h8M11 14h6"/></svg><h3>Stories from the past</h3><p>Ancient Egypt, Rome, the Mayans, medieval life, wars, kings, myths and mysteries. People and places you will actually want to hear about.</p></div>
+  <div class="pillar"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 19.5A9 9 0 0 1 12.5 7a9 9 0 1 0 8.5 12.5z"/><path d="M23 6v3M21.5 7.5h3M26 13v2M25 14h2"/></svg><h3>Calm, slow telling. Interesting and informative.</h3><p>A soft voice told gently and calmly. Very relaxing, with no sudden sounds and a quiet background (soft rain or crackling fire) chosen for each story.</p></div>
+  <div class="pillar"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M25 5c-8 1-14 7-16 17l-2 5"/><path d="M9 22c5 0 9-2 12-6l-4-1c3-1 5-4 6-7"/></svg><h3>Thoroughly researched.</h3><p>Every story is carefully researched and fact-checked, then told in a slow, quiet voice, so you can learn real history while you drift off to sleep. And pick up where you left off the next day.</p></div>
+ </div>
+</section>
+<section class="wrap tonight" id="tonight" aria-labelledby="tonight-h">
+ <div class="tonight-head"><h2 id="tonight-h">Tonight's story</h2></div>
+ <div class="tgrid"><a class="feat-media" id="feat" href="https://www.youtube.com/watch?v=jj0BzU71WPM" target="_blank" rel="noopener" data-id="14-great-war" data-m="flat" data-snd="rain" data-clip="video/hover/14-great-war.mp4"><span class="frame"><img src="posters/14-great-war-1200.webp" srcset="posters/14-great-war-720.webp 720w, posters/14-great-war-1200.webp 1200w" sizes="(max-width:900px) calc(100vw - 32px), 1100px" alt="" width="1200" height="675" loading="lazy" decoding="async"><span class="wm" aria-hidden="true"></span><span class="cardtag" aria-hidden="true">Learn History, Sleep Well</span></span><span class="cap fcap"><span class="newest">Featured</span><span class="era" data-k="when">1914 to 1918</span><span class="ftitle" data-k="title">The Great War</span><span class="fsub" data-k="subtitle"></span><span class="row"><span class="len" data-k="length">2 hr 7 min</span><span class="snd" data-snd="rain" data-k="sound">Soft rain</span><span class="go gobtn">Watch on YouTube <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span></span><span class="sr"> (opens YouTube in a new tab)</span></span></a></div>
+</section>
+<section class="stories-intro" id="stories" aria-labelledby="stories-h">
+ <div class="wrap"><h2 id="stories-h">Quiet sounds to choose from</h2>
+ <p class="lead"><span class="snd-w r">Soft Rain</span> is gentle rain under the voice, with a few slow raindrops falling over the paintings. <span class="snd-w f">Crackling Fire</span> is a warm, crackling fire under the voice, with glowing embers drifting up over the paintings and a faint, soft breeze. Stories are being added to the channel now. Each card below opens our YouTube channel.</p>
+ <div class="snd-try" role="group" aria-label="Hear the background sounds"><button type="button" class="btn ghost" data-try="rain">&#9654; Hear Soft Rain</button><button type="button" class="btn ghost" data-try="fire">&#9654; Hear Crackling Fire</button></div>
+ <p class="snd-note" style="margin:10px 0 0;font-size:.9rem;opacity:.75">These short samples play on their own, so they sound louder than the sound sits under the voice in the videos. In the stories it is much quieter.</p></div>
+ <a class="fsub" id="fsub" href="https://www.youtube.com/@SleeplessHistoryLovers?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>
+ <div class="gbar" id="gbar"><div class="gbar-in" role="group" aria-label="Show stories by type"><button type="button" data-f="" aria-pressed="true">All <span class="n">2</span></button><button type="button" data-f="series" aria-pressed="false">Series <span class="n">1</span></button><button type="button" data-f="war" aria-pressed="false">Wars <span class="n">1</span></button><button type="button" data-f="ancient" aria-pressed="false">Ancient <span class="n">1</span></button><button type="button" data-f="modern" aria-pressed="false">Modern <span class="n">1</span></button><button type="button" data-f="religion" aria-pressed="false">Religion <span class="n">1</span></button><button type="button" data-f="rain" aria-pressed="false">Soft Rain <span class="n">2</span></button><a class="gabout" href="#about">About</a></div></div>
+<p class="status" id="status" aria-live="polite" hidden></p>
+ <div class="wrap" id="list">
+<section class="genre" data-sec="medieval" id="medieval" aria-labelledby="h-medieval"><h2 id="h-medieval">The Medieval World</h2>
+<p class="soon">Coming soon: How to Survive a Medieval Winter, Why It Sucked to Be a Medieval Assassin</p>
+</section>
+<section class="genre" data-sec="war" id="war" aria-labelledby="h-war"><h2 id="h-war">Wars &amp; Battles</h2>
+<ul class="grid"><li class="tile" data-id="14-great-war" data-tags="rain war modern" data-m="flat" data-snd="rain" data-clip="video/hover/14-great-war.mp4"><a class="tl" href="https://www.youtube.com/watch?v=jj0BzU71WPM" target="_blank" rel="noopener"><span class="frame"><img src="posters/14-great-war-720.webp" srcset="posters/14-great-war-720.webp 720w, posters/14-great-war-1200.webp 1200w" sizes="(max-width:640px) calc(100vw - 40px), (max-width:1380px) calc(50vw - 46px), 645px" alt="" width="1200" height="675" loading="lazy" decoding="async"><span class="wm" aria-hidden="true"></span><span class="cardtag" aria-hidden="true">Learn History, Sleep Well</span></span><span class="cap"><h3 class="ttl">The Great War</h3><span class="row"><span class="era">1914 to 1918</span><span class="len">2 hr 7 min</span><span class="snd" data-snd="rain">Soft rain</span></span><span class="sr"> (opens YouTube in a new tab)</span></span></a></li></ul>
+<p class="soon">Coming soon: Napoleon, Alexander the Great, Julius Caesar Parts 1 to 5</p>
+</section>
+<section class="genre" data-sec="myths" id="myths" aria-labelledby="h-myths"><h2 id="h-myths">Myths &amp; Legends</h2>
+<p class="soon">Coming soon: Atlantis, Greek Myths</p>
+</section>
+<section class="genre" data-sec="ancient" id="ancient" aria-labelledby="h-ancient"><h2 id="h-ancient">The Ancient World</h2>
+<p class="soon">Coming soon: Tutankhamun, The Mayans, The Sumerians</p>
+</section>
+<section class="genre" data-sec="religion" id="religion" aria-labelledby="h-religion"><h2 id="h-religion">Religion</h2>
+<div class="series" data-series id="s-jesus"><h3><span class="st">Jesus</span> <span class="pill">10 parts, in order</span></h3><ul class="grid"><li class="tile" data-id="35-jesus-01-god-of-abraham" data-tags="series rain religion ancient" data-m="flat" data-snd="rain" data-clip="video/hover/35-jesus-01-god-of-abraham.mp4"><a class="tl" href="https://www.youtube.com/watch?v=hSICWlnymag" target="_blank" rel="noopener"><span class="frame"><img src="posters/35-jesus-01-god-of-abraham-720.webp" srcset="posters/35-jesus-01-god-of-abraham-720.webp 720w, posters/35-jesus-01-god-of-abraham-1200.webp 1200w" sizes="(max-width:640px) calc(100vw - 40px), (max-width:1380px) calc(50vw - 46px), 645px" alt="" width="1200" height="675" loading="lazy" decoding="async"><span class="wm" aria-hidden="true"></span><span class="cardtag" aria-hidden="true">Learn History, Sleep Well</span></span><span class="cap"><h4 class="ttl">Jesus Pt1</h4><span class="sub">God of Abraham</span><span class="row"><span class="era">c. 2000 BC - 6 BC</span><span class="len">2 hr 26 min</span><span class="snd" data-snd="rain">Soft rain</span></span><span class="sr"> (opens YouTube in a new tab)</span></span></a></li></ul></div>
+<p class="soon">Coming soon: Jesus Parts 2 to 5</p>
+</section>
+ <p class="more"><a class="btn ghost" href="https://www.youtube.com/@SleeplessHistoryLovers/videos" target="_blank" rel="noopener">See every story on YouTube</a></p>
+ </div>
+</section>
+<section class="wrap about" id="about" aria-labelledby="about-h">
+ <h2 id="about-h">About</h2>
+ <div class="about-grid">
+  <figure class="about-fig"><img class="about-img" src="hero/bed-1024.webp" srcset="hero/bed-1024.webp 1024w, hero/bed-1536.webp 1536w" sizes="(max-width:900px) calc(100vw - 40px), 520px" width="1024" height="601" loading="lazy" alt="Napoleon, Buddha, Jesus and Lincoln asleep in one bed under a moonlit window"><figcaption class="about-cap">Napoleon, Buddha, Jesus and Lincoln: even the greats had trouble sleeping.</figcaption></figure>
+  <div class="about-text">
+   <p class="about-p">I'm just somebody who really loves history, a little bit of mystery, interesting tidbits and often has a hard time sleeping.</p>
+   <p class="about-p">Each story has been written and thoroughly researched. Fact checked. Rewritten again and touched up multiple times to ensure that it is something that I myself would like to listen to, learn about and, more importantly, help put me at ease so I can drift into oblivion.</p>
+   <p class="about-p">I hope that it can do the same for you and that you really enjoy these stories from the past. And hey, you might even learn something new.</p>
+   <p class="about-p about-sign">So I'll see you in the stories.</p>
+   <p class="about-ask">Want a story I haven't told yet? Tell me in the comments on YouTube.</p>
+  </div>
+ </div>
+</section>
+<section class="wrap" id="faq"><div class="faq">
+ <div><h2>Good to know</h2></div>
+ <div>
+ <details><summary>Is it free?</summary><p>Yes. Everything is free on YouTube.</p></details>
+ <details><summary>Will it really put me to sleep?</summary><p>That is the aim. The stories are slow and soft, with no cliffhangers, so your mind can settle and let go. If a story is still going when you wake, the quiet sound carries on for 18 minutes after it ends.</p></details>
+ <details><summary>What are the pictures?</summary><p>Real museum and archive pictures wherever they exist. Where none exist, we use AI-made paintings in a classical style, made to match the words. The narrator's voice is made with AI too.</p></details>
+ <details><summary>Can I ask a question or request a story?</summary><p>Yes. Leave a comment on any video on <a href="https://www.youtube.com/@SleeplessHistoryLovers" target="_blank" rel="noopener">our YouTube channel</a>. We read them, and your requests help us choose the next story.</p></details>
+ <details><summary>Why are there no ads in the middle?</summary><p>An ad in the middle of a bedtime story would wake you up. We keep them off.</p></details></div></div></section>
+<div class="end" id="end"><div class="moon" aria-hidden="true"></div><h2>Tonight, the past becomes your <em>bedtime story</em>.</h2><p>Subscribe so the next story is waiting when you are.</p><a class="btn" href="https://www.youtube.com/@SleeplessHistoryLovers?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
+</main>
+<footer><div class="f"><p class="note">About the sounds: steady, soft background sound can help the mind settle at bedtime, but the research is early and mixed. Not medical advice.<br>2 stories with Soft Rain &middot; 0 with Crackling Fire &middot; no mid-roll ads<br>&copy; Sleepless History Lovers</p><nav aria-label="Footer"><a href="https://www.youtube.com/@SleeplessHistoryLovers" target="_blank" rel="noopener">YouTube</a><a href="privacy.html">Privacy</a><a href="#top">Back to the top</a></nav></div></footer>
+<script src="lenis.min.js" defer></script>
+<script src="site.js?v=1798602530" defer></script>
+</body></html>

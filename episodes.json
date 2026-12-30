@@ -1,0 +1,1481 @@
+{
+ "_help": "'featured' = Tonight's story. 'start' = the three cards under 'New here?'. A card plays its story on hover only when video/hover/<id>.mp4 exists (tools/make_hover_clips.py). Edit, then: zsh tools/build_all.sh",
+ "channel": "https://www.youtube.com/@SleeplessHistoryLovers",
+ "featured": "14-great-war",
+ "most_loved": "14-great-war",
+ "sections": [
+  {
+   "id": "medieval",
+   "title": "The Medieval World"
+  },
+  {
+   "id": "war",
+   "title": "Wars & Battles"
+  },
+  {
+   "id": "myths",
+   "title": "Myths & Legends"
+  },
+  {
+   "id": "ancient",
+   "title": "The Ancient World"
+  },
+  {
+   "id": "modern",
+   "title": "The Modern Age"
+  },
+  {
+   "id": "religion",
+   "title": "Religion"
+  }
+ ],
+ "series": [
+  {
+   "title": "After Rome",
+   "section": "medieval",
+   "note": "2 parts, in order"
+  },
+  {
+   "title": "Greek Myths",
+   "section": "myths",
+   "note": "2 parts, in order"
+  },
+  {
+   "title": "Ancient Egypt",
+   "section": "ancient",
+   "note": "3 parts, in order"
+  },
+  {
+   "title": "Lost Cities",
+   "section": "ancient",
+   "note": "2 parts, in order"
+  },
+  {
+   "title": "Russia",
+   "section": "medieval",
+   "note": "2 parts, in order"
+  },
+  {
+   "title": "World War II",
+   "section": "war",
+   "note": "3 parts, in order"
+  },
+  {
+   "title": "Julius Caesar",
+   "section": "war",
+   "note": "5 parts, in order"
+  },
+  {
+   "title": "Wars of the Roses",
+   "section": "war",
+   "note": "5 parts, in order"
+  },
+  {
+   "title": "Genghis Khan",
+   "section": "war",
+   "note": "5 parts, in order"
+  },
+  {
+   "title": "Roman Empire",
+   "section": "ancient",
+   "note": "2 parts, in order"
+  },
+  {
+   "title": "The Trojan War",
+   "section": "myths",
+   "note": "2 parts, in order"
+  },
+  {
+   "title": "The Odyssey",
+   "section": "myths",
+   "note": "2 parts, in order"
+  },
+  {
+   "title": "The Vikings",
+   "section": "medieval",
+   "note": "2 parts, in order"
+  },
+  {
+   "title": "Pirates",
+   "section": "modern",
+   "note": "2 parts, in order"
+  },
+  {
+   "title": "Medieval Soldiers",
+   "section": "war",
+   "note": "2 parts, in order"
+  },
+  {
+   "title": "Jesus",
+   "section": "religion",
+   "note": "10 parts, in order"
+  }
+ ],
+ "episodes": [
+  {
+   "id": "07-after-rome-1",
+   "title": "After Rome Pt1",
+   "subtitle": "The Legions Sail Away",
+   "when": "AD 400 - 450",
+   "length": "about 2 hr 5 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "medieval"
+   ],
+   "section": "medieval",
+   "series": "After Rome",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "medieval",
+   "wave": 3
+  },
+  {
+   "id": "08-after-rome-2",
+   "title": "After Rome Pt2",
+   "subtitle": "Saxons and the Age of Arthur",
+   "when": "AD 450 - 650",
+   "length": "about 2 hr 8 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "medieval"
+   ],
+   "section": "medieval",
+   "series": "After Rome",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "medieval",
+   "wave": 3
+  },
+  {
+   "id": "18-russia",
+   "title": "Russia Pt1",
+   "subtitle": "From the Vikings of Kiev to Peter the Great",
+   "when": "AD 862 - 1698",
+   "length": "about 1 hr 43 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "medieval"
+   ],
+   "section": "medieval",
+   "series": "Russia",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "medieval",
+   "wave": 9
+  },
+  {
+   "id": "76-russia-2",
+   "title": "Russia Pt2",
+   "subtitle": "From Peter the Great to the Last Tsar",
+   "when": "1698 - 1918",
+   "length": "about 1 hr 42 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "medieval"
+   ],
+   "section": "medieval",
+   "series": "Russia",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "medieval",
+   "wave": 9
+  },
+  {
+   "id": "51-vikings",
+   "title": "The Vikings Pt1",
+   "subtitle": "Real Daily Life and the Long Voyages",
+   "when": "AD 793 - 1066",
+   "length": "about 1 hr 48 min",
+   "sound": "fire",
+   "tags": [
+    "series",
+    "fire",
+    "medieval"
+   ],
+   "section": "medieval",
+   "series": "The Vikings",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "medieval",
+   "wave": 9
+  },
+  {
+   "id": "73-vikings-2",
+   "title": "The Vikings Pt2",
+   "subtitle": "Real Daily Life and the Long Voyages",
+   "when": "AD 793 - 1066",
+   "length": "about 2 hr 5 min",
+   "sound": "fire",
+   "tags": [
+    "series",
+    "fire",
+    "medieval"
+   ],
+   "section": "medieval",
+   "series": "The Vikings",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "medieval",
+   "wave": 9
+  },
+  {
+   "id": "23-medieval-village",
+   "title": "Why You Wouldn't Last a Day in a Medieval Village",
+   "subtitle": "",
+   "when": "c. AD 1300",
+   "length": "about 2 hr 5 min",
+   "sound": "fire",
+   "tags": [
+    "wouldnt",
+    "fire",
+    "medieval"
+   ],
+   "section": "medieval",
+   "series": null,
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "medieval",
+   "wave": 9
+  },
+  {
+   "id": "53-medieval-daily-life",
+   "title": "Why You Wouldn't Last a Day in Medieval Times",
+   "subtitle": "",
+   "when": "London, c. AD 1400",
+   "length": "about 2 hr 29 min",
+   "sound": "rain",
+   "tags": [
+    "wouldnt",
+    "rain",
+    "medieval"
+   ],
+   "section": "medieval",
+   "series": null,
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "medieval",
+   "wave": 9
+  },
+  {
+   "id": "63-feudal-japan-day",
+   "title": "Why You Wouldn't Last a Day in Feudal Japan",
+   "subtitle": "",
+   "when": "Edo, 1691",
+   "length": "about 2 hr 36 min",
+   "sound": "rain",
+   "tags": [
+    "wouldnt",
+    "rain",
+    "medieval"
+   ],
+   "section": "medieval",
+   "series": null,
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "medieval",
+   "wave": 9
+  },
+  {
+   "id": "24-medieval-winter",
+   "title": "How to Survive a Medieval Winter",
+   "subtitle": "",
+   "when": "c. AD 1300",
+   "length": "about 2 hr 7 min",
+   "sound": "fire",
+   "tags": [
+    "sucked",
+    "fire",
+    "medieval"
+   ],
+   "section": "medieval",
+   "series": null,
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "medieval",
+   "wave": 9
+  },
+  {
+   "id": "56-medieval-assassin",
+   "title": "Why It Sucked to Be a Medieval Assassin",
+   "subtitle": "",
+   "when": "c. AD 1100 - 1500",
+   "length": "about 2 hr 31 min",
+   "sound": "rain",
+   "tags": [
+    "sucked",
+    "rain",
+    "medieval"
+   ],
+   "section": "medieval",
+   "series": null,
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "medieval",
+   "wave": 9
+  },
+  {
+   "id": "06-alexander",
+   "title": "Alexander the Great",
+   "subtitle": "",
+   "when": "356 - 323 BC",
+   "length": "2 hr 14 min",
+   "sound": "rain",
+   "tags": [
+    "rain",
+    "war"
+   ],
+   "section": "war",
+   "series": null,
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 3
+  },
+  {
+   "id": "13-bronze-age",
+   "title": "The Bronze Age Collapse",
+   "subtitle": "",
+   "when": "c. 1200 - 1150 BC",
+   "length": "about 2 hr 7 min",
+   "sound": "rain",
+   "tags": [
+    "rain",
+    "war"
+   ],
+   "section": "war",
+   "series": null,
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 3
+  },
+  {
+   "id": "15-assyrians",
+   "title": "The Assyrians",
+   "subtitle": "",
+   "when": "c. 900 - 612 BC",
+   "length": "about 2 hr 20 min",
+   "sound": "rain",
+   "tags": [
+    "rain",
+    "war"
+   ],
+   "section": "war",
+   "series": null,
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 3
+  },
+  {
+   "id": "20-caesar-1",
+   "title": "Julius Caesar Pt1",
+   "subtitle": "From the Subura to Gaul",
+   "when": "100 - 60 BC",
+   "length": "2 hr 6 min",
+   "sound": "fire",
+   "tags": [
+    "series",
+    "fire",
+    "war"
+   ],
+   "section": "war",
+   "series": "Julius Caesar",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 3
+  },
+  {
+   "id": "21-caesar-2",
+   "title": "Julius Caesar Pt2",
+   "subtitle": "The Conquest of Gaul",
+   "when": "58 - 50 BC",
+   "length": "2 hr 11 min",
+   "sound": "fire",
+   "tags": [
+    "series",
+    "fire",
+    "war"
+   ],
+   "section": "war",
+   "series": "Julius Caesar",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 3
+  },
+  {
+   "id": "32-caesar-3",
+   "title": "Julius Caesar Pt3",
+   "subtitle": "The Rubicon and the Civil War",
+   "when": "49 - 45 BC",
+   "length": "about 2 hr 24 min",
+   "sound": "fire",
+   "tags": [
+    "series",
+    "fire",
+    "war"
+   ],
+   "section": "war",
+   "series": "Julius Caesar",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 3
+  },
+  {
+   "id": "33-caesar-4",
+   "title": "Julius Caesar Pt4",
+   "subtitle": "The Ides of March",
+   "when": "45 - 44 BC",
+   "length": "1 hr 43 min",
+   "sound": "fire",
+   "tags": [
+    "series",
+    "fire",
+    "war"
+   ],
+   "section": "war",
+   "series": "Julius Caesar",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 3
+  },
+  {
+   "id": "34-caesar-5",
+   "title": "Julius Caesar Pt5",
+   "subtitle": "Antony, Cleopatra and the First Emperor",
+   "when": "44 - 27 BC",
+   "length": "about 2 hr 11 min",
+   "sound": "fire",
+   "tags": [
+    "series",
+    "fire",
+    "war"
+   ],
+   "section": "war",
+   "series": "Julius Caesar",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 3
+  },
+  {
+   "id": "57-wars-of-the-roses-1-the-shepherd-king",
+   "title": "Wars of the Roses Pt1",
+   "subtitle": "The Shepherd King",
+   "when": "1422 - 1455",
+   "length": "about 2 hr 7 min",
+   "sound": "fire",
+   "tags": [
+    "series",
+    "fire",
+    "war"
+   ],
+   "section": "war",
+   "series": "Wars of the Roses",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "medieval",
+   "wave": 9
+  },
+  {
+   "id": "58-wars-of-the-roses-2-the-duke-of-york",
+   "title": "Wars of the Roses Pt2",
+   "subtitle": "The Duke of York",
+   "when": "1455 - 1461",
+   "length": "about 2 hr 2 min",
+   "sound": "fire",
+   "tags": [
+    "series",
+    "fire",
+    "war"
+   ],
+   "section": "war",
+   "series": "Wars of the Roses",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "medieval",
+   "wave": 9
+  },
+  {
+   "id": "59-wars-of-the-roses-3-sun-in-splendour",
+   "title": "Wars of the Roses Pt3",
+   "subtitle": "The Sun in Splendour",
+   "when": "1461 - 1469",
+   "length": "about 2 hr 4 min",
+   "sound": "fire",
+   "tags": [
+    "series",
+    "fire",
+    "war"
+   ],
+   "section": "war",
+   "series": "Wars of the Roses",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "medieval",
+   "wave": 9
+  },
+  {
+   "id": "60-wars-of-the-roses-4-the-kingmaker",
+   "title": "Wars of the Roses Pt4",
+   "subtitle": "The Kingmaker",
+   "when": "1469 - 1471",
+   "length": "about 2 hr 5 min",
+   "sound": "fire",
+   "tags": [
+    "series",
+    "fire",
+    "war"
+   ],
+   "section": "war",
+   "series": "Wars of the Roses",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "medieval",
+   "wave": 9
+  },
+  {
+   "id": "61-wars-of-the-roses-5-the-white-boar",
+   "title": "Wars of the Roses Pt5",
+   "subtitle": "The White Boar and the Red Dragon",
+   "when": "1471 - 1485",
+   "length": "about 2 hr 2 min",
+   "sound": "fire",
+   "tags": [
+    "series",
+    "fire",
+    "war"
+   ],
+   "section": "war",
+   "series": "Wars of the Roses",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "medieval",
+   "wave": 9
+  },
+  {
+   "id": "65-genghis-khan-1-temujin",
+   "title": "Genghis Khan Pt1",
+   "subtitle": "The Boy Called Temujin",
+   "when": "1162 - 1190",
+   "length": "about 2 hr 11 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "war"
+   ],
+   "section": "war",
+   "series": "Genghis Khan",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "medieval",
+   "wave": 9
+  },
+  {
+   "id": "66-genghis-khan-2-rise",
+   "title": "Genghis Khan Pt2",
+   "subtitle": "The Rise of the Great Khan",
+   "when": "1190 - 1206",
+   "length": "about 2 hr 33 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "war"
+   ],
+   "section": "war",
+   "series": "Genghis Khan",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "medieval",
+   "wave": 9
+  },
+  {
+   "id": "67-genghis-khan-3-world-opens",
+   "title": "Genghis Khan Pt3",
+   "subtitle": "China and the Silk Road",
+   "when": "1206 - 1219",
+   "length": "about 2 hr 16 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "war"
+   ],
+   "section": "war",
+   "series": "Genghis Khan",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "medieval",
+   "wave": 9
+  },
+  {
+   "id": "68-genghis-khan-4-last-ride",
+   "title": "Genghis Khan Pt4",
+   "subtitle": "The Last Ride",
+   "when": "1219 - 1227",
+   "length": "about 2 hr 22 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "war"
+   ],
+   "section": "war",
+   "series": "Genghis Khan",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "medieval",
+   "wave": 9
+  },
+  {
+   "id": "69-genghis-khan-5-kublai-khan",
+   "title": "Genghis Khan Pt5",
+   "subtitle": "Xanadu and Marco Polo",
+   "when": "1260 - 1294",
+   "length": "about 2 hr 29 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "war"
+   ],
+   "section": "war",
+   "series": "Genghis Khan",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "medieval",
+   "wave": 9
+  },
+  {
+   "id": "54-medieval-military",
+   "title": "Medieval Soldiers Pt1",
+   "subtitle": "Real Army Life, Castles and Sieges",
+   "when": "c. AD 1066 - 1250",
+   "length": "about 1 hr 42 min",
+   "sound": "fire",
+   "tags": [
+    "series",
+    "fire",
+    "war"
+   ],
+   "section": "war",
+   "series": "Medieval Soldiers",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "medieval",
+   "wave": 9
+  },
+  {
+   "id": "74-medieval-military-2",
+   "title": "Medieval Soldiers Pt2",
+   "subtitle": "Real Army Life, Castles and Sieges",
+   "when": "c. AD 1250 - 1365",
+   "length": "about 1 hr 42 min",
+   "sound": "fire",
+   "tags": [
+    "series",
+    "fire",
+    "war"
+   ],
+   "section": "war",
+   "series": "Medieval Soldiers",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "medieval",
+   "wave": 9
+  },
+  {
+   "id": "22-d-day-qwen",
+   "title": "D-Day",
+   "subtitle": "",
+   "when": "June 6, 1944",
+   "length": "2 hr 18 min",
+   "sound": "rain",
+   "tags": [
+    "rain",
+    "war"
+   ],
+   "section": "war",
+   "series": null,
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "modern",
+   "wave": 9
+  },
+  {
+   "id": "14-great-war",
+   "title": "The Great War",
+   "subtitle": "",
+   "when": "1914 to 1918",
+   "length": "2 hr 7 min",
+   "sound": "rain",
+   "tags": [
+    "rain",
+    "war"
+   ],
+   "section": "war",
+   "series": null,
+   "url": "https://www.youtube.com/watch?v=jj0BzU71WPM",
+   "era": "modern",
+   "wave": 3
+  },
+  {
+   "id": "19-pacific-war",
+   "title": "The Pacific War",
+   "subtitle": "Pearl Harbor to Tokyo Bay",
+   "when": "1941 - 1945",
+   "length": "about 2 hr 15 min",
+   "sound": "rain",
+   "tags": [
+    "rain",
+    "war"
+   ],
+   "section": "war",
+   "series": null,
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "modern",
+   "wave": 9
+  },
+  {
+   "id": "25-home-front",
+   "title": "The American Home Front",
+   "subtitle": "",
+   "when": "1941 - 1945",
+   "length": "about 2 hr 10 min",
+   "sound": "fire",
+   "tags": [
+    "fire",
+    "war"
+   ],
+   "section": "war",
+   "series": null,
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "modern",
+   "wave": 3
+  },
+  {
+   "id": "26-napoleon",
+   "title": "Napoleon",
+   "subtitle": "",
+   "when": "1769 - 1821",
+   "length": "2 hr 17 min",
+   "sound": "rain",
+   "tags": [
+    "rain",
+    "war"
+   ],
+   "section": "war",
+   "series": null,
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "modern",
+   "wave": 3
+  },
+  {
+   "id": "27-american-revolution",
+   "title": "The American Revolution",
+   "subtitle": "",
+   "when": "1775 - 1783",
+   "length": "about 2 hr 28 min",
+   "sound": "rain",
+   "tags": [
+    "rain",
+    "war"
+   ],
+   "section": "war",
+   "series": null,
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "modern",
+   "wave": 9
+  },
+  {
+   "id": "45-ww2-part-1",
+   "title": "World War II Pt1",
+   "subtitle": "Poland, Dunkirk and the Blitz",
+   "when": "1939 - 1941",
+   "length": "about 2 hr 58 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "war"
+   ],
+   "section": "war",
+   "series": "World War II",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "modern",
+   "wave": 9
+  },
+  {
+   "id": "46-ww2-part-2",
+   "title": "World War II Pt2",
+   "subtitle": "The War Widens",
+   "when": "1941 - 1943",
+   "length": "about 2 hr 41 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "war"
+   ],
+   "section": "war",
+   "series": "World War II",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "modern",
+   "wave": 9
+  },
+  {
+   "id": "77-ww2-part-3",
+   "title": "World War II Pt3",
+   "subtitle": "Tehran to Berlin and the Peace",
+   "when": "1943 - 1945",
+   "length": "about 2 hr 2 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "war"
+   ],
+   "section": "war",
+   "series": "World War II",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "modern",
+   "wave": 9
+  },
+  {
+   "id": "04-atlantis",
+   "title": "Atlantis",
+   "subtitle": "Plato's Lost City",
+   "when": "Plato, c. 360 BC",
+   "length": "1 hr 55 min",
+   "sound": "rain",
+   "tags": [
+    "rain",
+    "myths"
+   ],
+   "section": "myths",
+   "series": null,
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 3
+  },
+  {
+   "id": "09-greek-myths-1",
+   "title": "Greek Myths Pt1",
+   "subtitle": "Chaos, Titans and Olympians",
+   "when": "Age of myth",
+   "length": "2 hr 3 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "myths"
+   ],
+   "section": "myths",
+   "series": "Greek Myths",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 3
+  },
+  {
+   "id": "10-greek-myths-2",
+   "title": "Greek Myths Pt2",
+   "subtitle": "The Age of Heroes",
+   "when": "Age of myth",
+   "length": "2 hr 32 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "myths"
+   ],
+   "section": "myths",
+   "series": "Greek Myths",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 3
+  },
+  {
+   "id": "49-trojan-war",
+   "title": "The Trojan War Pt1",
+   "subtitle": "The Legend and the Real Troy",
+   "when": "c. 1200 BC",
+   "length": "about 1 hr 59 min",
+   "sound": "fire",
+   "tags": [
+    "series",
+    "fire",
+    "myths"
+   ],
+   "section": "myths",
+   "series": "The Trojan War",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 9
+  },
+  {
+   "id": "71-trojan-war-2",
+   "title": "The Trojan War Pt2",
+   "subtitle": "The Legend and the Real Troy",
+   "when": "c. 1200 BC",
+   "length": "about 1 hr 55 min",
+   "sound": "fire",
+   "tags": [
+    "series",
+    "fire",
+    "myths"
+   ],
+   "section": "myths",
+   "series": "The Trojan War",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 9
+  },
+  {
+   "id": "50-odyssey",
+   "title": "The Odyssey Pt1",
+   "subtitle": "Ten Years Home From Troy",
+   "when": "Homer, c. 700 BC",
+   "length": "about 2 hr 6 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "myths"
+   ],
+   "section": "myths",
+   "series": "The Odyssey",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 9
+  },
+  {
+   "id": "70-odyssey-2",
+   "title": "The Odyssey Pt2",
+   "subtitle": "Ten Years Home From Troy",
+   "when": "Homer, c. 700 BC",
+   "length": "about 2 hr 24 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "myths"
+   ],
+   "section": "myths",
+   "series": "The Odyssey",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 9
+  },
+  {
+   "id": "02-sumerians",
+   "title": "The Sumerians",
+   "subtitle": "",
+   "when": "c. 3500 - 2000 BC",
+   "length": "2 hr 8 min",
+   "sound": "rain",
+   "tags": [
+    "rain",
+    "ancient"
+   ],
+   "section": "ancient",
+   "series": null,
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 3
+  },
+  {
+   "id": "03-maya",
+   "title": "The Mayans",
+   "subtitle": "",
+   "when": "c. 2000 BC - AD 900",
+   "length": "about 2 hr 24 min",
+   "sound": "rain",
+   "tags": [
+    "rain",
+    "ancient"
+   ],
+   "section": "ancient",
+   "series": null,
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 9
+  },
+  {
+   "id": "05-tutankhamun",
+   "title": "Tutankhamun",
+   "subtitle": "The Boy King and His Tomb",
+   "when": "c. 1332 - 1323 BC",
+   "length": "1 hr 54 min",
+   "sound": "fire",
+   "tags": [
+    "fire",
+    "ancient"
+   ],
+   "section": "ancient",
+   "series": null,
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 3
+  },
+  {
+   "id": "11-egypt-1",
+   "title": "Ancient Egypt Pt1",
+   "subtitle": "The Age of the Pyramids",
+   "when": "c. 2600 - 2100 BC",
+   "length": "about 1 hr 48 min",
+   "sound": "fire",
+   "tags": [
+    "series",
+    "fire",
+    "ancient"
+   ],
+   "section": "ancient",
+   "series": "Ancient Egypt",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 3
+  },
+  {
+   "id": "12-egypt-2",
+   "title": "Ancient Egypt Pt2",
+   "subtitle": "Kings of the Middle and New Kingdoms",
+   "when": "c. 2050 - 1350 BC",
+   "length": "1 hr 33 min",
+   "sound": "fire",
+   "tags": [
+    "series",
+    "fire",
+    "ancient"
+   ],
+   "section": "ancient",
+   "series": "Ancient Egypt",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 3
+  },
+  {
+   "id": "78-egypt-3",
+   "title": "Ancient Egypt Pt3",
+   "subtitle": "From Akhenaten to Cleopatra",
+   "when": "c. 1350 - 30 BC",
+   "length": "about 2 hr 1 min",
+   "sound": "fire",
+   "tags": [
+    "series",
+    "fire",
+    "ancient"
+   ],
+   "section": "ancient",
+   "series": "Ancient Egypt",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 3
+  },
+  {
+   "id": "16-lost-cities-1",
+   "title": "Lost Cities Pt1",
+   "subtitle": "Troy, Petra and Great Zimbabwe",
+   "when": "Troy c. 1200 BC to Great Zimbabwe c. AD 1300",
+   "length": "about 1 hr 59 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "ancient"
+   ],
+   "section": "ancient",
+   "series": "Lost Cities",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 3
+  },
+  {
+   "id": "17-lost-cities-2",
+   "title": "Lost Cities Pt2",
+   "subtitle": "Angkor and Machu Picchu",
+   "when": "Angkor c. AD 1100, Machu Picchu c. AD 1450",
+   "length": "about 2 hr 21 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "ancient"
+   ],
+   "section": "ancient",
+   "series": "Lost Cities",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 3
+  },
+  {
+   "id": "28-pompeii",
+   "title": "Pompeii",
+   "subtitle": "",
+   "when": "August AD 79",
+   "length": "about 2 hr 19 min",
+   "sound": "rain",
+   "tags": [
+    "rain",
+    "ancient"
+   ],
+   "section": "ancient",
+   "series": null,
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 9
+  },
+  {
+   "id": "30-roman-empire",
+   "title": "Roman Empire Pt1",
+   "subtitle": "Augustus to Marcus Aurelius",
+   "when": "27 BC - AD 180",
+   "length": "about 1 hr 46 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "ancient"
+   ],
+   "section": "ancient",
+   "series": "Roman Empire",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 3
+  },
+  {
+   "id": "72-roman-empire-2",
+   "title": "Roman Empire Pt2",
+   "subtitle": "Daily Life to the Fall",
+   "when": "AD 180 - 476",
+   "length": "about 1 hr 50 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "ancient"
+   ],
+   "section": "ancient",
+   "series": "Roman Empire",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 3
+  },
+  {
+   "id": "55-early-humans",
+   "title": "Why You Wouldn't Last a Day in the Ice Age",
+   "subtitle": "",
+   "when": "c. 40,000 years ago",
+   "length": "about 2 hr 29 min",
+   "sound": "fire",
+   "tags": [
+    "wouldnt",
+    "fire",
+    "ancient"
+   ],
+   "section": "ancient",
+   "series": null,
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 9
+  },
+  {
+   "id": "62-ancient-greece-day",
+   "title": "Why You Wouldn't Last a Day in Ancient Greece",
+   "subtitle": "",
+   "when": "c. 430 BC",
+   "length": "about 2 hr 46 min",
+   "sound": "rain",
+   "tags": [
+    "wouldnt",
+    "rain",
+    "ancient"
+   ],
+   "section": "ancient",
+   "series": null,
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 9
+  },
+  {
+   "id": "29-world-war-to-cold-war",
+   "title": "After WW2",
+   "subtitle": "",
+   "when": "1945 to 1953",
+   "length": "about 2 hr 43 min",
+   "sound": "rain",
+   "tags": [
+    "rain",
+    "modern"
+   ],
+   "section": "modern",
+   "series": null,
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "modern",
+   "wave": 9
+  },
+  {
+   "id": "31-gilded-age",
+   "title": "The Gilded Age",
+   "subtitle": "",
+   "when": "1870 - 1900",
+   "length": "about 2 hr 33 min",
+   "sound": "rain",
+   "tags": [
+    "rain",
+    "modern"
+   ],
+   "section": "modern",
+   "series": null,
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "modern",
+   "wave": 9
+  },
+  {
+   "id": "52-pirates",
+   "title": "Pirates Pt1",
+   "subtitle": "Real Daily Life Aboard",
+   "when": "c. 1650 - 1730",
+   "length": "about 1 hr 46 min",
+   "sound": "fire",
+   "tags": [
+    "series",
+    "fire",
+    "modern"
+   ],
+   "section": "modern",
+   "series": "Pirates",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "modern",
+   "wave": 9
+  },
+  {
+   "id": "75-pirates-2",
+   "title": "Pirates Pt2",
+   "subtitle": "Real Daily Life Aboard",
+   "when": "1716 - 1726",
+   "length": "about 1 hr 45 min",
+   "sound": "fire",
+   "tags": [
+    "series",
+    "fire",
+    "modern"
+   ],
+   "section": "modern",
+   "series": "Pirates",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "modern",
+   "wave": 9
+  },
+  {
+   "id": "64-wild-west-day",
+   "title": "Why You Wouldn't Last a Day in the Wild West",
+   "subtitle": "",
+   "when": "1878",
+   "length": "about 2 hr 32 min",
+   "sound": "fire",
+   "tags": [
+    "wouldnt",
+    "fire",
+    "modern"
+   ],
+   "section": "modern",
+   "series": null,
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "modern",
+   "wave": 9
+  },
+  {
+   "id": "35-jesus-01-god-of-abraham",
+   "title": "Jesus Pt1",
+   "subtitle": "God of Abraham",
+   "when": "c. 2000 BC - 6 BC",
+   "length": "2 hr 26 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "religion"
+   ],
+   "section": "religion",
+   "series": "Jesus",
+   "url": "https://www.youtube.com/watch?v=hSICWlnymag",
+   "era": "ancient",
+   "wave": 1
+  },
+  {
+   "id": "36-jesus-02-world-and-birth",
+   "title": "Jesus Pt2",
+   "subtitle": "World and Birth",
+   "when": "c. 6 BC - AD 26",
+   "length": "2 hr 15 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "religion"
+   ],
+   "section": "religion",
+   "series": "Jesus",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 1
+  },
+  {
+   "id": "37-jesus-03-lake-and-fishermen",
+   "title": "Jesus Pt3",
+   "subtitle": "Lake and Fishermen",
+   "when": "c. AD 27",
+   "length": "about 2 hr 1 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "religion"
+   ],
+   "section": "religion",
+   "series": "Jesus",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 1
+  },
+  {
+   "id": "38-jesus-04-sermon-on-the-mount",
+   "title": "Jesus Pt4",
+   "subtitle": "The Sermon on the Mount",
+   "when": "c. AD 28",
+   "length": "1 hr 41 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "religion"
+   ],
+   "section": "religion",
+   "series": "Jesus",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 1
+  },
+  {
+   "id": "39-jesus-05-stories-he-told",
+   "title": "Jesus Pt5",
+   "subtitle": "Stories He Told",
+   "when": "c. AD 29",
+   "length": "1 hr 41 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "religion"
+   ],
+   "section": "religion",
+   "series": "Jesus",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 1
+  },
+  {
+   "id": "40-jesus-06-storms-bread-and-light",
+   "title": "Jesus Pt6",
+   "subtitle": "Storms, Bread and Light",
+   "when": "c. AD 30",
+   "length": "1 hr 39 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "religion"
+   ],
+   "section": "religion",
+   "series": "Jesus",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 2
+  },
+  {
+   "id": "41-jesus-07-the-last-week",
+   "title": "Jesus Pt7",
+   "subtitle": "The Last Week",
+   "when": "c. AD 33",
+   "length": "1 hr 54 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "religion"
+   ],
+   "section": "religion",
+   "series": "Jesus",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 2
+  },
+  {
+   "id": "42-jesus-08-empty-tomb-and-fire",
+   "title": "Jesus Pt8",
+   "subtitle": "The Empty Tomb and the Fire",
+   "when": "AD 33 - 46",
+   "length": "about 2 hr 4 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "religion"
+   ],
+   "section": "religion",
+   "series": "Jesus",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 2
+  },
+  {
+   "id": "43-jesus-09-pauls-road",
+   "title": "Jesus Pt9",
+   "subtitle": "Paul's Road",
+   "when": "AD 34 - 70",
+   "length": "about 2 hr 30 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "religion"
+   ],
+   "section": "religion",
+   "series": "Jesus",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 2
+  },
+  {
+   "id": "44-jesus-10-catacombs-to-emperor",
+   "title": "Jesus Pt10",
+   "subtitle": "Catacombs to Emperor",
+   "when": "AD 100 - 325",
+   "length": "about 2 hr 39 min",
+   "sound": "rain",
+   "tags": [
+    "series",
+    "rain",
+    "religion"
+   ],
+   "section": "religion",
+   "series": "Jesus",
+   "url": "https://www.youtube.com/@SleeplessHistoryLovers",
+   "era": "ancient",
+   "wave": 2
+  }
+ ],
+ "start": [
+  "14-great-war",
+  "35-jesus-01-god-of-abraham"
+ ],
+ "coming_soon": {
+  "medieval": [
+   "How to Survive a Medieval Winter",
+   "Why It Sucked to Be a Medieval Assassin"
+  ],
+  "war": [
+   "Napoleon",
+   "Alexander the Great",
+   "Julius Caesar Parts 1 to 5"
+  ],
+  "myths": [
+   "Atlantis",
+   "Greek Myths"
+  ],
+  "ancient": [
+   "Tutankhamun",
+   "The Mayans",
+   "The Sumerians"
+  ],
+  "religion": [
+   "Jesus Parts 2 to 5"
+  ]
+ },
+ "watch": [
+  "14-great-war",
+  "35-jesus-01-god-of-abraham"
+ ]
+}
